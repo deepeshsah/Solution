@@ -1,0 +1,3 @@
+config_path,natural_language_query,hard_criteria,soft_criteria
+tax_lawyer.yml,Experienced tax lawyer with a JD degree,three_plus_years_experience,has_jd_degree,corporate_transaction_experience,irs_audit_experience,legal_writing_expertise
+bankers.yml,Investment banking associate with an MBA and experience in healthcare,two_plus_years_banking,mba_us_university,healthcare_investment_banking_experience,healthcare_ma_transactions,healthcare_metrics_knowledge
